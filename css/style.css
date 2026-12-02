@@ -4,6 +4,8 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+
 header {
     position: sticky;
     top: 0;
@@ -33,6 +35,7 @@ body {
     padding: 40px;
     color: #49352B;
     max-width: 600px;
+    position:relative
     
 }
 .decoration {
@@ -931,4 +934,7 @@ nav {
     display: flex;
     align-items: center;
     gap: 30px;
+    margin-top: 20px;
+margin-bottom: 20px;
+justify-content: center;
 }
