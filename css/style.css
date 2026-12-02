@@ -326,17 +326,13 @@ footer p:first-child {
     font-weight: 600;
     color: #49352B;
     margin-bottom: 20px;
-}.photography-table th,
+}
 .photography-table td {
     padding: 15px;
     border: 1px solid #B76E4B;
     text-align: left;
 }
-.photography-table th {
-    background-color: #49352B;
-    color: #FAF3E8;
-    font-weight: 600;
-}
+
 .photography-table tr:nth-child(even) {
     background-color: #E8D5C0;
 }
@@ -534,7 +530,7 @@ footer p:first-child {
     background-color: #B76E4B;
     padding: 10px 20px;
     border-radius: 25px;
-    transition: all 0.3s ease;
+    transition: background-color 0.3s ease;
 }
 .collection-cards a:hover {
     background-color: #49352B;
